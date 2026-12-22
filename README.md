@@ -4,7 +4,7 @@ This repository accompanies the paper:
 
 > *Fine-grained approach to metamorphic slicing: Enhancing fault localization in the absence of oracle.*
 > Daixu Ren, Zheng Zheng, Huai Liu, Tsong Yueh Chen.
-> Submitted to *Information and Software Technology*.
+> Published in *Information and Software Technology*, 200 (2026), 108297. [DOI: 10.1016/j.infsof.2026.108297](https://doi.org/10.1016/j.infsof.2026.108297).
 
 It contains the source code, mutants, metamorphic relations (MRs), test cases, experimental scripts, and result spreadsheets needed to reproduce the empirical study in the paper.
 
@@ -141,4 +141,4 @@ If you use this code or data, please cite the paper above.
 
 ## 9. Contact
 
-For questions about the artifact, please open a GitHub issue or contact the author Daixu Ren (<rendaixu@tiangong.edu.au>).
+For questions about the artifact, please open a GitHub issue or contact the author Daixu Ren (<rendaixu@tiangong.edu.cn>).
